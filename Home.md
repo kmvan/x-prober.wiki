@@ -9,7 +9,8 @@
 
 # Advanced usage
 - Multi servers
-- Usage temperature sensor
+- Use temperature sensor
+- Use extensions
 - ...
 
 # Contribution
